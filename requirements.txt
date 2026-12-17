@@ -1,0 +1,4 @@
+apache-airflow==2.9.3
+pandas>=2.0
+numpy>=1.24
+pytest>=7.0

@@ -1,0 +1,11 @@
+customer_id,customer_name,orders,total_spent
+1.0,Customer 1,20,84715.3
+38.0,Customer 38,19,81043.9
+171.0,Customer 171,20,79324.25
+185.0,Customer 185,21,76680.4
+193.0,Customer 193,20,67915.75
+170.0,Customer 170,16,67490.85
+155.0,Customer 155,17,67193.9
+128.0,Customer 128,15,67185.15
+123.0,Customer 123,18,64922.95
+197.0,Customer 197,17,64812.65

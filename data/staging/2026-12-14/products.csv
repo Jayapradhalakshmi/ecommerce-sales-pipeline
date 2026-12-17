@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,1999,1100
+2,Smart Watch,Electronics,3499,2200
+3,Power Bank,Electronics,1299,700
+4,Bluetooth Speaker,Electronics,2499,1400
+5,Cotton T-Shirt,Fashion,499,200
+6,Jeans,Fashion,1299,600
+7,Sneakers,Fashion,2199,1100
+8,Backpack,Fashion,999,450
+9,Mixer Grinder,Home,2999,1800
+10,Bedsheet Set,Home,1199,500
+11,LED Lamp,Home,599,250
+12,Water Bottle,Home,399,150
+13,Python Handbook,Books,699,300
+14,Data Science Guide,Books,899,400
+15,Tamil Classics,Books,349,150
